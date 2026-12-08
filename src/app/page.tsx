@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Hero } from "@/components/home/Hero";
 import { ScrollRevealText } from "@/components/home/ScrollRevealText";
 import { ServicesStrip } from "@/components/home/ServicesStrip";
+import { SocialMediaShowcase } from "@/components/home/SocialMediaShowcase";
 import { ReferencesSection } from "@/components/references/ReferencesSection";
 import { ReferencesCTA } from "@/components/home/ReferencesCTA";
 import { StatementBanner } from "@/components/home/StatementBanner";
@@ -43,6 +44,7 @@ export default function Home() {
         <ScrollRevealText text="Bir web sitesi sadece bir vitrin değildir; markanızın dijitaldeki sesi, güveni ve büyüme motorudur." />
       </section>
       <ServicesStrip />
+      <SocialMediaShowcase />
       <ReferencesSection />
       <ReferencesCTA />
       <StatementBanner />
