@@ -76,6 +76,58 @@ const SILVER_SURFACE =
 
 export const REFERENCES: Reference[] = [
   {
+    slug: "bogazici-denizcilik",
+    client: "Boğaziçi Denizcilik",
+    headline: "Boğaz'da güçlü bir denizcilik dili.",
+    body: "Kadıköy'deki denizcilik eğitim kurumu için sinematik, sade ve tutarlı bir sosyal medya kimliği.",
+    discipline: "Sosyal Medya Yönetimi / İçerik Tasarımı / Reels",
+    stack: "Instagram · Aylık Takvim · Story & Reels",
+    liveUrl: "https://www.instagram.com/bogazicidenizcilik/",
+    wide: {
+      src: "/referanslar/bogazici-denizcilik-wide.png",
+      width: 3200,
+      height: 1212,
+      tone: "dark",
+    },
+    mobile: {
+      kind: "stacked",
+      src: "/referanslar/bogazici-denizcilik-portrait.png",
+      width: 1122,
+      height: 1200,
+      surface: "#0c2249",
+      tone: "dark",
+      fit: "bleed",
+    },
+    imageAlt:
+      "Boğaziçi Denizcilik'in mavi ve gün batımı kırmızısı renk paleti üzerinde Instagram profilini gösteren telefon ve seçili sosyal medya post tasarımları.",
+  },
+  {
+    slug: "ozel-bodrum-denizcilik",
+    client: "Özel Bodrum Denizcilik",
+    headline: "Güven veren bir denizcilik deneyimi.",
+    body: "Denizcilik eğitimi veren bir kurum için sade, tutarlı ve dikkat çeken bir sosyal medya kimliği.",
+    discipline: "Sosyal Medya Yönetimi / İçerik Tasarımı / Reels",
+    stack: "Instagram · Aylık Takvim · Story & Reels",
+    liveUrl: "https://www.instagram.com/ozelbodrumdenizcilik/",
+    wide: {
+      src: "/referanslar/ozel-bodrum-denizcilik-wide.png",
+      width: 3200,
+      height: 1212,
+      tone: "dark",
+    },
+    mobile: {
+      kind: "stacked",
+      src: "/referanslar/ozel-bodrum-denizcilik-portrait.png",
+      width: 1122,
+      height: 1200,
+      surface: "#0b1a6e",
+      tone: "dark",
+      fit: "bleed",
+    },
+    imageAlt:
+      "Özel Bodrum Denizcilik'in kobalt lacivert ve kırmızı renk paleti üzerinde Instagram profilini gösteren telefon ve seçili sosyal medya post tasarımları.",
+  },
+  {
     slug: "dunyanin-cicegi",
     client: "Dünyanın Çiçeği",
     headline: "Zarif bir çiçek alışveriş deneyimi.",
@@ -157,35 +209,10 @@ export const REFERENCES: Reference[] = [
     imageAlt:
       "Kırık beyaz zeminde podyum üzerinde Bali Sapanca Bungalov web sitesinin telefon ve dizüstü bilgisayardaki görünümü.",
   },
-  {
-    slug: "ozel-bodrum-denizcilik",
-    client: "Özel Bodrum Denizcilik",
-    headline: "Güven veren bir denizcilik deneyimi.",
-    body: "Denizcilik eğitimi veren bir kurum için sade, tutarlı ve dikkat çeken bir sosyal medya kimliği.",
-    discipline: "Sosyal Medya Yönetimi / İçerik Tasarımı / Reels",
-    stack: "Instagram · Canva · Remotion",
-    liveUrl: "https://www.instagram.com/ozelbodrumdenizcilik/",
-    wide: {
-      src: "/referanslar/ozel-bodrum-denizcilik-wide.webp",
-      width: 2000,
-      height: 758,
-      tone: "light",
-    },
-    mobile: {
-      kind: "artwork",
-      src: "/referanslar/ozel-bodrum-denizcilik-portrait.webp",
-      width: 1438,
-      height: 1798,
-      tone: "light",
-    },
-    textInArtwork: true,
-    imageAlt:
-      "Turkuaz denizde ilerleyen beyaz bir yat ve yanında Özel Bodrum Denizcilik Instagram profilini gösteren telefon.",
-  },
 ];
 
 /** The homepage shows a subset; /referanslar shows everything. */
-export const FEATURED_REFERENCES = REFERENCES.slice(0, 3);
+export const FEATURED_REFERENCES = REFERENCES.slice(0, 5);
 
 export function getReference(slug: string): Reference | undefined {
   return REFERENCES.find((reference) => reference.slug === slug);
